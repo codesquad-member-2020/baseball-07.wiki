@@ -1,1 +1,120 @@
-API Document
+# Mock API
+
+## Games
+
+/games 
+
+```jsx
+{
+	"games": [
+		{
+			"id": 1, 
+			"home_team": {
+				"id": 1,
+				"name": "Twins"
+			}, 
+			"away_team": {
+				"id": 2,
+				"name": "Marvel"
+			}
+		},
+		{
+			"id": 2, 
+			"home_team": {
+				"id": 3,
+				"name": "Rockets"
+			}, 
+			"away_team": {
+				"id": 4,
+				"name": "Tigers"
+			}
+		}
+	]
+}
+
+```
+
+post   `/games/1/teams/1`
+
+입장 요청 
+
+```jsx
+{
+	result: "ok" | "fail"
+}
+```
+
+get /games/1
+team 이름, team별 score, 투구 수, 해당 이닝 타자 기록
+```jsx
+	{
+		"result": {
+			"pitcher": {
+				"name": "최동원", 
+				"pitch_count": 10
+			}, 
+			"hitter": {
+				"name" : "류현진", 
+				"order" : 7, 
+				"total": {
+					"hit_count": 1
+				}
+			}, 
+			"inning": 1, 
+			"turn": "top", 
+			"pitch_result": "ball" | "hit" | "strike" | "out",
+			"out": true | false,
+		},
+// 		최신순으로 정렬
+		"pitch_history" : 
+			[
+				{
+					"hitter": "류현진",
+					"hitter_order": 3,
+					"pitch_results" : [
+						"ball", "ball", "strike", "out"
+					]
+				},
+				{
+					"hitter": "이용대",
+					"hitter_order": 2,
+					"pitch_results" : [
+						"ball", "ball", "strike", "ball", "ball"
+					]
+				},
+				{
+					"hitter": "아무개",
+					"hitter_order": 1,
+					"pitch_results" : [
+					"strike", "strike", "strike", "out"
+					]
+				}
+			],
+			
+		"inning_total": {
+			"ball": 2, 
+			"strike" : 1, 
+			"out": 1,
+			"base_1": "류현진",
+			"base_2": null,
+			"base_3": null
+		}, 
+		
+		"game": {
+			"id": 1, 
+			"home_team": {
+				"id": 1,
+				"name": "Twins", 
+				"score": 1, 
+			}, 
+			"away_team": {
+				"id": 2,
+				"name": "Marvel", 
+				"score": 5
+			}
+			
+		}
+	}
+
+```
+
