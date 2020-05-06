@@ -2,7 +2,7 @@
 
 ## Games
 
-/games 
+get `/games` 
 
 ```jsx
 {
