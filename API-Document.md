@@ -132,7 +132,7 @@ GET /games/1/score
 	}, 
 	"away_team": {
 		"name": "Marvels"
-		"result": [1,1,1,1,1,1, 1]
+		"result": [1,1,1,1,1,1,1]
 	}
 }
 
