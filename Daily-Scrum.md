@@ -1,6 +1,12 @@
 Daily Scrum
 
+<summary>
+
 ## 05/06 Scrum
+
+</summary>
+
+<details markdown="1">
 
 Delma
 - 어제 한 일
@@ -25,3 +31,11 @@ Mocha
 엘리
 
 Lime
+
+
+
+
+</details>
+
+<summary>
+
