@@ -3,6 +3,7 @@
 ## Games
 
 GET `/games` 
+- 게임 리스트 요청
 
 ```jsx
 {
@@ -35,8 +36,7 @@ GET `/games`
 ```
 
 PATCH `/games/1/teams/1`
-
-입장 요청 
+- 입장 요청 
 
 ```jsx
 {
@@ -122,6 +122,8 @@ POST `/games/1`
 ```
 
 GET /games/1/score 
+- 이닝 별 점수 기록 
+
 ```
 {
 	"home_team" : {
@@ -137,6 +139,7 @@ GET /games/1/score
 ```
 
 GET /games/1/teams
+- 각 팀 타자 정보
 
 ```
 {
