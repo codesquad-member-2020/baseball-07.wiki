@@ -7,30 +7,30 @@ GET `/games`
 
 ```jsx
 {
-	"games": [
-		{
-			"id": 1, 
-			"home_team": {
-				"id": 1,
-				"name": "Twins"
-			}, 
-			"away_team": {
-				"id": 2,
-				"name": "Marvel"
-			}
-		},
-		{
-			"id": 2, 
-			"home_team": {
-				"id": 3,
-				"name": "Rockets"
-			}, 
-			"away_team": {
-				"id": 4,
-				"name": "Tigers"
-			}
-		}
-	]
+    "games": [
+        {
+            "id": 1,
+            "home_team": {
+                "id": 1,
+                "name": "Twins"
+            },
+            "away_team": {
+                "id": 2,
+                "name": "Marvel"
+            }
+        },
+        {
+            "id": 2,
+            "home_team": {
+                "id": 3,
+                "name": "Rockets"
+            },
+            "away_team": {
+                "id": 4,
+                "name": "Tigers"
+            }
+        }
+    ]
 }
 
 ```
