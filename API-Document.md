@@ -38,6 +38,7 @@ GET `/games`
 
 PATCH `/games/1/teams/1`
 - 입장 요청 
+- [URL] https://a2ce38a7-8dc6-4960-847e-fd40393fe743.mock.pstmn.io/games/1/teams/1
 
 ```jsx
 {
@@ -47,6 +48,8 @@ PATCH `/games/1/teams/1`
 
 POST `/games/1`
 - team 이름, team별 score, 투구 수, 해당 이닝 타자 기록
+- [URL] https://a2ce38a7-8dc6-4960-847e-fd40393fe743.mock.pstmn.io/games/1
+
 ```jsx
 {
 	// Pitch버튼 요청 시 결과
@@ -129,6 +132,7 @@ POST `/games/1`
 
 GET /games/1/score 
 - 이닝 별 점수 기록 
+- [URL] https://a2ce38a7-8dc6-4960-847e-fd40393fe743.mock.pstmn.io/games/1/score
 
 ```
 {
@@ -146,6 +150,7 @@ GET /games/1/score
 
 GET /games/1/teams
 - 각 팀 타자 정보
+- [URL] https://a2ce38a7-8dc6-4960-847e-fd40393fe743.mock.pstmn.io/games/1/teams
 
 ```
 {
