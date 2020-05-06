@@ -57,9 +57,9 @@ GET `/games/1`
 			"hitter": {
 				"name" : "류현진", 
 				"order" : 7, 
-				"total": {
-					"hit_count": 1
-				}
+                                "bat_count": 5, 
+                                "hit_count": 1
+			
 			}, 
 			"inning": 1, 
 			"turn": "top", 
