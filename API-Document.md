@@ -121,3 +121,77 @@ GET `/games/1`
 
 ```
 
+GET /games/1/score 
+```
+{
+	"home_team" : {
+		"name": "Tigers"
+		"result": [1,0,1,1,1,1,1]
+	}, 
+	"away_team": {
+		"name": "Marvels"
+		"result": [1,1,1,1,1,1, 1]
+	}
+}
+
+```
+
+GET /games/1/teams
+
+```
+{
+	"home_team" : [
+		{
+			"name": "김광진", 
+			"bat_count": 10, 
+			"hit_count": 1, 
+			"out_count": 0, 
+			"average": 0.1
+		},
+		{
+			"name": "이동규", 
+			"bat_count": 10, 
+			"hit_count": 1, 
+			"out_count": 0, 
+			"average": 0.1
+		},
+		{
+			"name": "아무개", 
+			"bat_count": 10, 
+			"hit_count": 1, 
+			"out_count": 0, 
+			"average": 0.1
+		},
+	], 
+	"away_team": [
+		{
+			"name": "모카", 
+			"bat_count": 10, 
+			"hit_count": 1, 
+			"out_count": 0, 
+			"average": 0.1
+		},
+		{
+			"name": "엘리", 
+			"bat_count": 10, 
+			"hit_count": 1, 
+			"out_count": 0, 
+			"average": 0.1
+		},
+		{
+			"name": "델마", 
+			"bat_count": 10, 
+			"hit_count": 1, 
+			"out_count": 0, 
+			"average": 0.1
+		},
+		{
+			"name": "라임", 
+			"bat_count": 10, 
+			"hit_count": 1, 
+			"out_count": 0, 
+			"average": 0.1
+		},
+	]
+}
+```
