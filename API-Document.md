@@ -2,7 +2,7 @@
 
 ## Games
 
-get `/games` 
+GET `/games` 
 
 ```jsx
 {
@@ -34,7 +34,7 @@ get `/games`
 
 ```
 
-post   `/games/1/teams/1`
+POST `/games/1/teams/1`
 
 입장 요청 
 
@@ -44,10 +44,11 @@ post   `/games/1/teams/1`
 }
 ```
 
-get /games/1
-team 이름, team별 score, 투구 수, 해당 이닝 타자 기록
+GET `/games/1`
+- team 이름, team별 score, 투구 수, 해당 이닝 타자 기록
 ```jsx
 	{
+// Pitch버튼 요청 시 결과
 		"result": {
 			"pitcher": {
 				"name": "최동원", 
