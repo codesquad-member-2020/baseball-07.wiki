@@ -47,77 +47,82 @@ PATCH `/games/1/teams/1`
 POST `/games/1`
 - team 이름, team별 score, 투구 수, 해당 이닝 타자 기록
 ```jsx
-	{
-// Pitch버튼 요청 시 결과
-		"result": {
-			"pitcher": {
-				"name": "최동원", 
-				"pitch_count": 10
-			}, 
-			"hitter": {
-				"name" : "류현진", 
-				"order" : 7, 
-                                "bat_count": 5, 
-                                "hit_count": 1
-			
-			}, 
-			"inning": 1, 
-			"turn": "top", 
-// `pitch_result`필드는 out은 현재 볼을 던져서 나온 결과 
-			"pitch_result": "ball" | "hit" | "strike" | "out",
-// `out`필드는 3strike면 true 아니면 false  
-			"out": true | false,
+{
+	// Pitch버튼 요청 시 결과
+	"result": {
+		"pitcher": {
+			"name": "최동원",
+			"pitch_count": 10
 		},
-// 		최신순으로 정렬
-		"pitch_history" : 
-			[
-				{
-					"hitter": "류현진",
-					"hitter_order": 3,
-					"pitch_results" : [
-						"ball", "ball", "strike", "out"
-					]
-				},
-				{
-					"hitter": "이용대",
-					"hitter_order": 2,
-					"pitch_results" : [
-						"ball", "ball", "strike", "ball", "ball"
-					]
-				},
-				{
-					"hitter": "아무개",
-					"hitter_order": 1,
-					"pitch_results" : [
-					"strike", "strike", "strike", "out"
-					]
-				}
-			],
-			
-		"inning_total": {
-			"ball": 2, 
-			"strike" : 1, 
-			"out": 1,
-			"base_1": "류현진",
-			"base_2": null,
-			"base_3": null
-		}, 
-		
-		"game": {
-			"id": 1, 
-			"home_team": {
-				"id": 1,
-				"name": "Twins", 
-				"score": 1, 
-			}, 
-			"away_team": {
-				"id": 2,
-				"name": "Marvel", 
-				"score": 5
-			}
-			
+		"hitter": {
+			"name": "류현진",
+			"order": 7,
+			"bat_count": 5,
+			"hit_count": 1
+		},
+		"inning": 1,
+		"turn": "top",
+		// `pitch_result`필드는 out은 현재 볼을 던져서 나온 결과 
+		"pitch_result": "ball" | "hit" | "strike" | "out",
+		// `out`필드는 3strike면 true 아니면 false  
+		"out": true | false,
+	},
+	// 		최신순으로 정렬
+	"pitch_history": [
+		{
+			"hitter": "류현진",
+			"hitter_order": 3,
+			"pitch_results": [
+				"ball",
+				"ball",
+				"strike",
+				"out"
+			]
+		},
+		{
+			"hitter": "이용대",
+			"hitter_order": 2,
+			"pitch_results": [
+				"ball",
+				"ball",
+				"strike",
+				"ball",
+				"ball"
+			]
+		},
+		{
+			"hitter": "아무개",
+			"hitter_order": 1,
+			"pitch_results": [
+				"strike",
+				"strike",
+				"strike",
+				"out"
+			]
+		}
+	],
+	"inning_total": {
+		"ball": 2,
+		"strike": 1,
+		"out": 1,
+		"base_1": "류현진",
+		"base_2": null,
+		"base_3": null
+	},
+	"game": {
+		"id": 1,
+		"home_team": {
+			"id": 1,
+			"name": "Twins",
+			"score": 1,
+		},
+		"away_team": {
+			"id": 2,
+			"name": "Marvel",
+			"score": 5
 		}
 	}
+}
 
 ```
 
