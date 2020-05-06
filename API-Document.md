@@ -4,6 +4,7 @@
 
 GET `/games` 
 - 게임 리스트 요청
+- [URL] https://a2ce38a7-8dc6-4960-847e-fd40393fe743.mock.pstmn.io/games
 
 ```jsx
 {
