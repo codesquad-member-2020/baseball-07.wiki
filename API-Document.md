@@ -34,7 +34,7 @@ GET `/games`
 
 ```
 
-POST `/games/1/teams/1`
+PATCH `/games/1/teams/1`
 
 입장 요청 
 
@@ -44,7 +44,7 @@ POST `/games/1/teams/1`
 }
 ```
 
-GET `/games/1`
+POST `/games/1`
 - team 이름, team별 score, 투구 수, 해당 이닝 타자 기록
 ```jsx
 	{
