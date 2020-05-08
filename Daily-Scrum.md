@@ -2,7 +2,7 @@
 
 <summary>
 
-## 05/06 Scrum
+## 05/06 WED Scrum
 
 </summary>
 
@@ -52,7 +52,7 @@ Lime
 
 <summary>
 
-## 05/07 Scrum
+## 05/07 THU Scrum
 
 </summary>
 
@@ -106,7 +106,7 @@ Lime
 
 <summary>
 
-## 05/08 Scrum
+## 05/08 FRI Scrum
 
 </summary>
 
