@@ -36,9 +36,9 @@ GET `/games`
 
 ```
 
-PATCH `/games/1/teams/1`
+PATCH `/games/1/{teamName}`
 - 입장 요청 
-- [URL] https://a2ce38a7-8dc6-4960-847e-fd40393fe743.mock.pstmn.io/games/1/teams/1
+- [URL] https://a2ce38a7-8dc6-4960-847e-fd40393fe743.mock.pstmn.io/games/1/Twins
 
 ```jsx
 {
@@ -46,9 +46,9 @@ PATCH `/games/1/teams/1`
 }
 ```
 
-POST `/games/1`
+POST `/games/1/{teamName}`
 - team 이름, team별 score, 투구 수, 해당 이닝 타자 기록
-- [URL] https://a2ce38a7-8dc6-4960-847e-fd40393fe743.mock.pstmn.io/games/1
+- [URL] https://a2ce38a7-8dc6-4960-847e-fd40393fe743.mock.pstmn.io/games/1/Twins
 
 ```jsx
 {
