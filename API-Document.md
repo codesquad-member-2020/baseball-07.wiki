@@ -11,22 +11,22 @@ GET `/games`
     "games": [
         {
             "id": 1,
-            "home_team": {
+            "homeTeam": {
                 "id": 1,
                 "name": "Twins"
             },
-            "away_team": {
+            "awayTeam": {
                 "id": 2,
                 "name": "Marvel"
             }
         },
         {
             "id": 2,
-            "home_team": {
+            "homeTeam": {
                 "id": 3,
                 "name": "Rockets"
             },
-            "away_team": {
+            "awayTeam": {
                 "id": 4,
                 "name": "Tigers"
             }
@@ -65,27 +65,27 @@ POST `/games/1/{teamName}`
 	"result": {
 		"pitcher": {
 			"name": "최동원",
-			"pitch_count": 10
+			"pitchCount": 10
 		},
 		"hitter": {
 			"name": "류현진",
 			"order": 7,
-			"bat_count": 5,
-			"hit_count": 1
+			"batCount": 5,
+			"hitCount": 1
 		},
 		"inning": 1,
 		"turn": "top",
 		// `pitch_result`필드는 out은 현재 볼을 던져서 나온 결과 
-		"pitch_result": "ball" | "hit" | "strike" | "out",
+		"pitchResult": "ball" | "hit" | "strike" | "out",
 		// `out`필드는 3strike면 true 아니면 false  
 		"out": true | false,
 	},
 	// 		최신순으로 정렬
-	"pitch_history": [
+	"pitchHistory": [
 		{
 			"hitter": "류현진",
-			"hitter_order": 3,
-			"pitch_results": [
+			"hitterOrder": 3,
+			"pitchResults": [
 				"ball",
 				"ball",
 				"strike",
@@ -94,8 +94,8 @@ POST `/games/1/{teamName}`
 		},
 		{
 			"hitter": "이용대",
-			"hitter_order": 2,
-			"pitch_results": [
+			"hitterOrder": 2,
+			"pitchResults": [
 				"ball",
 				"ball",
 				"strike",
@@ -105,8 +105,8 @@ POST `/games/1/{teamName}`
 		},
 		{
 			"hitter": "아무개",
-			"hitter_order": 1,
-			"pitch_results": [
+			"hitterOrder": 1,
+			"pitchResults": [
 				"strike",
 				"strike",
 				"strike",
@@ -114,7 +114,7 @@ POST `/games/1/{teamName}`
 			]
 		}
 	],
-	"inning_total": {
+	"inningTotal": {
 		"ball": 2,
 		"strike": 1,
 		"out": 1,
@@ -124,12 +124,12 @@ POST `/games/1/{teamName}`
 	},
 	"game": {
 		"id": 1,
-		"home_team": {
+		"homeTeam": {
 			"id": 1,
 			"name": "Twins",
 			"score": 1,
 		},
-		"away_team": {
+		"awayTeam": {
 			"id": 2,
 			"name": "Marvel",
 			"score": 5
@@ -145,11 +145,11 @@ GET /games/1/score
 
 ```
 {
-	"home_team" : {
+	"homeTeam" : {
 		"name": "Tigers"
 		"result": [1,0,1,1,1,1,1]
 	}, 
-	"away_team": {
+	"awayTeam": {
 		"name": "Marvels"
 		"result": [1,1,1,1,1,1,1]
 	}
@@ -163,56 +163,56 @@ GET /games/1/teams
 
 ```
 {
-	"home_team": [
+	"homeTeam": [
 		{
 			"name": "김광진",
-			"bat_count": 10,
-			"hit_count": 1,
-			"out_count": 0,
+			"batCount": 10,
+			"hitCount": 1,
+			"outCount": 0,
 			"average": 0.1
 		},
 		{
 			"name": "이동규",
-			"bat_count": 10,
-			"hit_count": 1,
-			"out_count": 0,
+			"batCount": 10,
+			"hitCount": 1,
+			"outCount": 0,
 			"average": 0.1
 		},
 		{
 			"name": "아무개",
-			"bat_count": 10,
-			"hit_count": 1,
-			"out_count": 0,
+			"batCount": 10,
+			"hitCount": 1,
+			"outCount": 0,
 			"average": 0.1
 		},
 	],
-	"away_team": [
+	"awayTeam": [
 		{
 			"name": "모카",
-			"bat_count": 10,
-			"hit_count": 1,
-			"out_count": 0,
+			"batCount": 10,
+			"hitCount": 1,
+			"outCount": 0,
 			"average": 0.1
 		},
 		{
 			"name": "엘리",
-			"bat_count": 10,
-			"hit_count": 1,
-			"out_count": 0,
+			"batCount": 10,
+			"hitCount": 1,
+			"outCount": 0,
 			"average": 0.1
 		},
 		{
 			"name": "델마",
-			"bat_count": 10,
-			"hit_count": 1,
-			"out_count": 0,
+			"batCount": 10,
+			"hitCount": 1,
+			"outCount": 0,
 			"average": 0.1
 		},
 		{
 			"name": "라임",
-			"bat_count": 10,
-			"hit_count": 1,
-			"out_count": 0,
+			"batCount": 10,
+			"hitCount": 1,
+			"outCount": 0,
 			"average": 0.1
 		},
 	]
