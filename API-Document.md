@@ -75,7 +75,7 @@ POST `/games/1/{teamName}`
 		},
 		"inning": 1,
 		"turn": "top",
-		// `pitch_result`필드는 out은 현재 볼을 던져서 나온 결과 
+		// `pitchResult`필드는 out은 현재 볼을 던져서 나온 결과 
 		"pitchResult": "ball" | "hit" | "strike" | "out",
 		// `out`필드는 3strike면 true 아니면 false  
 		"out": true | false,
