@@ -56,7 +56,7 @@ PATCH `/games/1/{teamName}`
 ```
 
 POST `/games/1/{teamName}`
-- team 이름, team별 score, 투구 수, 해당 이닝 타자 기록
+- pitch 버튼 클릭 시 반환 api
 - [URL] https://a2ce38a7-8dc6-4960-847e-fd40393fe743.mock.pstmn.io/games/1/Twins
 
 ```jsx
@@ -79,7 +79,14 @@ POST `/games/1/{teamName}`
 		"pitchResult": "ball" | "hit" | "strike" | "out",
 		// `out`필드는 3strike면 true 아니면 false  
 		"out": true | false,
-	},
+	}
+}
+```
+
+GET `/games/1/{teamName}`
+게임에 입장 했을 때 최초 전체 데이터
+```
+{
 	// 		최신순으로 정렬
 	"pitchHistory": [
 		{
