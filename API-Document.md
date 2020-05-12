@@ -84,7 +84,7 @@ POST `/games/1/{teamName}`
 ```
 
 GET `/games/1/{teamName}`
-게임에 입장 했을 때 최초 전체 데이터
+- 게임에 입장 했을 때 최초 전체 데이터
 ```
 {
 	// 		최신순으로 정렬
@@ -146,7 +146,7 @@ GET `/games/1/{teamName}`
 
 ```
 
-GET /games/1/score 
+GET `/games/1/score`
 - 이닝 별 점수 기록 
 - [URL] https://a2ce38a7-8dc6-4960-847e-fd40393fe743.mock.pstmn.io/games/1/score
 
@@ -164,7 +164,7 @@ GET /games/1/score
 
 ```
 
-GET /games/1/teams
+GET `/games/1/teams`
 - 각 팀 타자 정보
 - [URL] https://a2ce38a7-8dc6-4960-847e-fd40393fe743.mock.pstmn.io/games/1/teams
 
