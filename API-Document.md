@@ -92,6 +92,8 @@ GET `/games/1/{teamName}`
 	// 		최신순으로 정렬
 	"pitchHistory": [
 		{
+                        "inning" : 1,
+                        "turn" : "top",
 			"hitter": "류현진",
 			"hitterOrder": 3,
 			"pitchResults": [
@@ -102,6 +104,8 @@ GET `/games/1/{teamName}`
 			]
 		},
 		{
+                        "inning" : 1,
+                        "turn" : "top",
 			"hitter": "이용대",
 			"hitterOrder": 2,
 			"pitchResults": [
@@ -113,6 +117,8 @@ GET `/games/1/{teamName}`
 			]
 		},
 		{
+                        "inning" : 1,
+                        "turn" : "top",
 			"hitter": "아무개",
 			"hitterOrder": 1,
 			"pitchResults": [
@@ -127,9 +133,7 @@ GET `/games/1/{teamName}`
 		"ball": 2,
 		"strike": 1,
 		"out": 1,
-		"base_1": "류현진",
-		"base_2": null,
-		"base_3": null
+		"base": 3        //3루 까지 풀 베이스
 	},
 	"game": {
 		"id": 1,
