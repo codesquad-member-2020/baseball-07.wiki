@@ -35,7 +35,7 @@ GET `/games`
 }
 
 ```
-GET `/games/1`
+GET `/games/{gameId}`
 - 게임 입장 가능 확인
 - [URL] https://a2ce38a7-8dc6-4960-847e-fd40393fe743.mock.pstmn.io/games/1
 ```
@@ -46,9 +46,9 @@ GET `/games/1`
      "awayTeam": "Marvel"
 }
 ```
-PATCH `/games/1/{teamName}`
+PATCH `/games/{gameId}/teams/{teamName}`
 - 입장 요청 
-- [URL] https://a2ce38a7-8dc6-4960-847e-fd40393fe743.mock.pstmn.io/games/1/Twins
+- [URL] https://a2ce38a7-8dc6-4960-847e-fd40393fe743.mock.pstmn.io/games/1/teams/Twins
 
 ```jsx
 {
@@ -56,9 +56,9 @@ PATCH `/games/1/{teamName}`
 }
 ```
 
-POST `/games/1/{teamName}`
+POST `/games/{gameId}/teams/{teamName}`
 - pitch 버튼 클릭 시 반환 api
-- [URL] https://a2ce38a7-8dc6-4960-847e-fd40393fe743.mock.pstmn.io/games/1/Twins
+- [URL] https://a2ce38a7-8dc6-4960-847e-fd40393fe743.mock.pstmn.io/games/1/teams/Twins
 
 ```jsx
 {
@@ -103,9 +103,9 @@ POST `/games/1/{teamName}`
 }
 ```
 
-GET `/games/1/{teamName}`
+GET `/games/{gameId}/teams/{teamName}`
 - 게임에 입장 했을 때 최초 전체 데이터
-- [URL] https://a2ce38a7-8dc6-4960-847e-fd40393fe743.mock.pstmn.io/games/1/Twins
+- [URL] https://a2ce38a7-8dc6-4960-847e-fd40393fe743.mock.pstmn.io/games/1/teams/Twins
 ```
 {
 	// 		최신순으로 정렬
@@ -170,9 +170,9 @@ GET `/games/1/{teamName}`
 }
 ```
 
-GET `/games/1/{teamName}/{inning}`
+GET `/games/{gameId}/teams/{teamName}/inning/{inning}`
 - 이닝별 타자 기록
-- [URL] https://a2ce38a7-8dc6-4960-847e-fd40393fe743.mock.pstmn.io/games/1/Twins/3
+- [URL] https://a2ce38a7-8dc6-4960-847e-fd40393fe743.mock.pstmn.io/games/1/teams/Twins/inning/3
 ```
 {
 	"pitchHistory": [
@@ -217,7 +217,7 @@ GET `/games/1/{teamName}/{inning}`
 }
 ```
 
-GET `/games/1/score`
+GET `/games/{gameId}/score`
 - 이닝 별 점수 기록 
 - [URL] https://a2ce38a7-8dc6-4960-847e-fd40393fe743.mock.pstmn.io/games/1/score
 
@@ -235,7 +235,7 @@ GET `/games/1/score`
 
 ```
 
-GET `/games/1/teams`
+GET `/games/{gameId}/teams`
 - 각 팀 타자 정보
 - [URL] https://a2ce38a7-8dc6-4960-847e-fd40393fe743.mock.pstmn.io/games/1/teams
 
