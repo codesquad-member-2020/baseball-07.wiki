@@ -156,14 +156,28 @@ GET `/games/{gameId}/score`
 
 ```
 {
-	"homeTeam" : {
-		"name": "Tigers"
-		"result": [1,0,1,1,1,1,1]
-	}, 
-	"awayTeam": {
-		"name": "Marvels"
-		"result": [1,1,1,1,1,1,1]
-	}
+    "homeTeam": {
+        "name": "Tigers"
+        "result": [
+            1,
+            2,
+            0,
+            4,
+            0,
+            1
+        ]
+    },
+    "awayTeam": {
+        "name": "Twins"
+        "result": [
+            2,
+            4,
+            3,
+            0,
+            0,
+            1
+        ]
+    }
 }
 
 ```
