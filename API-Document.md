@@ -111,42 +111,43 @@ GET `/games/{gameId}/teams/{teamName}/inning/{inning}`
 	"pitchHistory": [
 		{
 			"inning": 1,
-			"turn": "top",
-			"hitter": "류현진",
-			"hitterOrder": 3,
-			"pitchResults": [
-				"ball",
-				"ball",
-				"strike",
-				"out"
-			]
-		},
-		{
-			"inning": 1,
-			"turn": "top",
-			"hitter": "이용대",
-			"hitterOrder": 2,
-			"pitchResults": [
-				"ball",
-				"ball",
-				"strike",
-				"ball",
-				"ball"
-			]
-		},
-		{
-			"inning": 1,
-			"turn": "top",
-			"hitter": "아무개",
-			"hitterOrder": 1,
-			"pitchResults": [
-				"strike",
-				"strike",
-				"strike",
-				"out"
+			"histories": [
+				{
+				"turn": "top",
+				"hitter": "류현진",
+				"hitterOrder": 3,
+				"pitchResults": [
+						"ball",
+						"ball",
+						"strike",
+						"out"
+					]
+				},
+				{
+				"turn": "top",
+				"hitter": "이용대",
+				"hitterOrder": 2,
+				"pitchResults": [
+						"ball",
+						"ball",
+						"strike",
+						"ball",
+						"ball"
+					]
+				},
+				{
+					"turn": "top",
+					"hitter": "아무개",
+					"hitterOrder": 1,
+					"pitchResults": [
+						"strike",
+						"strike",
+						"strike",
+						"out"
+					]
+				}
 			]
 		}
-	]
 }
 ```
 
