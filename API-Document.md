@@ -80,6 +80,25 @@ POST `/games/1/{teamName}`
 		"pitchResult": "ball" | "hit" | "strike" | "out",
 		// `out`필드는 3strike면 true 아니면 false  
 		"out": true | false,
+	},
+	"inningTotal": {
+		"ball": 2,
+		"strike": 1,
+		"out": 1,
+		"base": 3        //3루 까지 풀 베이스
+	},
+	"game": {
+		"id": 1,
+		"homeTeam": {
+			"id": 1,
+			"name": "Twins",
+			"score": 1,
+		},
+		"awayTeam": {
+			"id": 2,
+			"name": "Marvel",
+			"score": 5
+		}
 	}
 }
 ```
