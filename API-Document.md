@@ -58,7 +58,7 @@ PATCH `/games/1/{teamName}`
 
 POST `/games/1/{teamName}`
 - pitch 버튼 클릭 시 반환 api
-- [URL] https://a2ce38a7-8dc6-4960-847e-fd40393fe743.mock.pstmn.io/games/1/Twins
+- [URL] https://a2ce38a7-8dc6-4960-847e-fd40393fe743.mock.pstmn.io/games/1/Tigers
 
 ```jsx
 {
