@@ -172,7 +172,7 @@ GET `/games/{gameId}/teams/{teamName}`
 
 GET `/games/{gameId}/teams/{teamName}/inning/{inning}`
 - 이닝별 타자 기록
-- [URL] https://a2ce38a7-8dc6-4960-847e-fd40393fe743.mock.pstmn.io/games/1/teams/Twins/inning/3
+- [URL] https://a2ce38a7-8dc6-4960-847e-fd40393fe743.mock.pstmn.io/games/1/teams/Twins/inning/1
 ```
 {
 	"pitchHistory": [
