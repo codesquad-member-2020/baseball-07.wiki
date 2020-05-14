@@ -86,6 +86,7 @@ POST `/games/1/{teamName}`
 
 GET `/games/1/{teamName}`
 - 게임에 입장 했을 때 최초 전체 데이터
+- [URL] https://a2ce38a7-8dc6-4960-847e-fd40393fe743.mock.pstmn.io/games/1/Tigers
 ```
 {
 	// 		최신순으로 정렬
