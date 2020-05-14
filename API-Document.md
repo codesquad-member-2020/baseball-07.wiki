@@ -149,12 +149,53 @@ GET `/games/1/{teamName}`
 		}
 	}
 }
+```
 
 GET `/games/1/{teamName}/{inning}`
 - 이닝별 타자 기록
 - [URL] https://a2ce38a7-8dc6-4960-847e-fd40393fe743.mock.pstmn.io/games/1/Twins/3
 ```
-
+{
+	"pitchHistory": [
+		{
+			"inning": 1,
+			"turn": "top",
+			"hitter": "류현진",
+			"hitterOrder": 3,
+			"pitchResults": [
+				"ball",
+				"ball",
+				"strike",
+				"out"
+			]
+		},
+		{
+			"inning": 1,
+			"turn": "top",
+			"hitter": "이용대",
+			"hitterOrder": 2,
+			"pitchResults": [
+				"ball",
+				"ball",
+				"strike",
+				"ball",
+				"ball"
+			]
+		},
+		{
+			"inning": 1,
+			"turn": "top",
+			"hitter": "아무개",
+			"hitterOrder": 1,
+			"pitchResults": [
+				"strike",
+				"strike",
+				"strike",
+				"out"
+			]
+		}
+	]
+}
 ```
 
 GET `/games/1/score`
