@@ -37,6 +37,7 @@ GET `/games`
 ```
 GET `/games/1`
 - 게임 입장 가능 확인
+- [URL] https://a2ce38a7-8dc6-4960-847e-fd40393fe743.mock.pstmn.io/games/1
 ```
 {
      "homeTeamEmpty" : true,
